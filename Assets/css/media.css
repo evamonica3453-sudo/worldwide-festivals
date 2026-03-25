@@ -1,0 +1,1272 @@
+@media (max-width: 768px) {
+
+    /* ===header==title=1=== */
+    .header-title {
+        height: 4vh;
+    }
+
+    .header-title h1 {
+        font-size: 15px;
+        text-transform: capitalize;
+        font-weight: normal;
+    }
+
+    /* ===header==title=2=== */
+    .header-title-2 {
+        height: 13.5vh;
+    }
+
+    .child-1 {
+        width: 80%;
+        height: 13.5vh;
+    }
+
+    .logo {
+        height: 9vh;
+        width: 27%;
+    }
+
+    .input {
+        width: 55%;
+    }
+
+
+    .child-2 {
+        width: 20%;
+    }
+
+    .child-2 .shopping-cart {
+        width: 100%;
+        height: 10vh;
+    }
+
+    .banner-section {
+        height: 85vh;
+    }
+
+    .religion-list-section {
+        height: 275vh;
+    }
+
+    .religion-list-parent {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .religion-list-parent .religion-list-parent-col {
+        margin-top: 20px;
+    }
+
+    .culture-information-section {
+        height: 747vh;
+    }
+
+    .culture-information-section .muslim-culture,
+    .culture-information-section .hindu-culture,
+    .culture-information-section .christain-culture {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        height: 245vh;
+    }
+
+    .culture-information-section .hindu-culture .hindu-culture-information {
+        height: 121vh;
+    }
+
+    .footer-email {
+        display: block;
+        height: 20vh;
+        width: 100%;
+        padding: 1.3% 0%;
+        position: relative;
+        text-align: center;
+    }
+
+    .footer-email svg {
+        position: absolute;
+        top: 20px;
+        left: 100px;
+    }
+
+    .footer-email h6 {
+        margin-left: 20px;
+    }
+
+    .footer-email button {
+        width: 18%;
+        font-weight: bold;
+    }
+
+    .footer-email input {
+        width: 46%;
+        margin-left: 2%;
+    }
+
+    .footer-main {
+        display: block;
+
+        height: 180vh;
+    }
+
+    .footer-main-child-3 {
+        width: 100%;
+        height: 45vh;
+    }
+
+    .footer-main-child-2 {
+        width: 50%;
+        margin: auto;
+    }
+
+    .footer-main-child-1 {
+        width: 50%;
+        margin: auto;
+    }
+
+    .footer-bottom {
+        text-align: center;
+    }
+
+
+
+
+
+
+
+
+
+
+    #nav-1440px {
+        display: none;
+    }
+
+    #nav-768px {
+        height: 8vh;
+        background-color: #dd9933;
+        width: 100%;
+        display: block;
+        position: relative;
+    }
+
+    #nav-768px ul li ul li a {
+        background-color: white;
+        border-top: 1px solid black;
+        padding: 10px 55px;
+        border-bottom: 1px solid transparent;
+    }
+
+    #nav-768px ul li ul li {
+        height: 8vh;
+
+    }
+
+    #nav-768px ul li ul li:nth-child(10) a {
+        /* background-color: aqua; */
+        padding: 12px 47px;
+
+    }
+
+    #nav-768px ul li ul li:nth-child(1) a {
+        border: none;
+    }
+
+    .fixed-button {
+        width: 70px;
+        height: 70px;
+    }
+
+    .fixed-button button {
+        width: 55px;
+        height: 55px;
+    }
+
+
+
+
+
+
+
+
+    /* =====about=responsive===== */
+    .about-section {
+        height: 225vh;
+    }
+
+    .about-section .about-parent {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .about-img {
+        margin-right: 0px;
+        margin-bottom: 50px;
+    }
+
+    .core-values-section {
+        height: 110vh;
+    }
+
+    .our-journey-section {
+        background-color: var(--dark-color);
+        height: 70vh;
+        padding: 18px 0px;
+    }
+
+    .comments-section {
+        height: 85vh;
+    }
+
+
+
+
+
+/* ====muslim=responsive==== */
+
+
+.muslim-banner-section,.hindu-banner-section,.christian-banner-section{
+    width: 100%;
+    height: 60vh;
+}
+.muslim-banner-section .img,.hindu-banner-section .img,.christian-banner-section .img{
+    height: 50vh;
+    width: 100%;
+}
+.islamic-celebrations{
+    height: 115vh;
+}
+.islamic-celebrations-parent {
+    width: 85%;
+    margin: auto;
+    height: 105vh;
+    background-color: var(--white-smoke-color);
+    padding: 20px 50px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column; 
+    gap: 40px;
+    border: 1px solid var(--primary-color);
+    transition: 0.3s;
+}
+.islamic-celebrations-parent .child-2 {
+    margin-right: 0;
+    width: 100%; 
+    max-width: fit-content; 
+    margin: 0 auto; 
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+.muslim-festival-section{
+    height: 300vh;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col{
+    height: 40vh;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-date-month{
+    width: 20%;
+    height: 40vh;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-information{
+    width: 60%;
+    height: 40vh;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .full-detail-button{
+    width: 20%;
+    height: 40vh;
+    padding-top: 10%;
+}
+
+
+
+
+.eid-ul-fitr-information-section{
+    height: 230vh;
+}    
+
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent{
+    height: 200vh;
+    width: 70%;
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-heading{
+    height: 40vh;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 425px) {
+
+    /* ===header==title=1=== */
+    .header-title {
+        height: 4vh;
+    }
+
+    .header-title h1 {
+        font-size: 15px;
+        text-transform: capitalize;
+        font-weight: normal;
+    }
+
+    /* ===header==title=2=== */
+    .header-title-2 {
+        height: 13.5vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .child-1 {
+        width: 60%;
+        height: 13.5vh;
+    }
+
+    .logo {
+        height: 9vh;
+        width: 100%;
+    }
+
+    .header-title-2 .input {
+        display: none;
+    }
+
+
+    .child-2 {
+        width: 40%;
+    }
+
+    .child-2 .shopping-cart {
+        width: 100%;
+        height: 10vh;
+    }
+
+    .banner-section {
+        height: 53vh;
+    }
+
+    .religion-list-section {
+        height: 275vh;
+    }
+
+    .religion-list-parent {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .religion-list-parent .religion-list-parent-col {
+        margin-top: 20px;
+    }
+
+    .culture-information-section {
+        height: 840vh;
+    }
+
+    .culture-information-section .muslim-culture,
+    .culture-information-section .hindu-culture,
+    .culture-information-section .christain-culture {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        height: 275vh;
+    }
+
+    .culture-information-section .muslim-culture .muslim-culture-information,
+    .culture-information-section .hindu-culture .hindu-culture-information,
+    .culture-information-section .christain-culture .christain-culture-information {
+        background-color: var(--white-smoke-color);
+        height: 150vh;
+    }
+
+
+    .religion-list-section h2,
+    .culture-information-section h2,
+    .brand-section h2 {
+        font-size: 30px;
+    }
+
+    .culture-information-section .muslim-culture .muslim-culture-information p,
+    .culture-information-section .hindu-culture .hindu-culture-information p,
+    .culture-information-section .christain-culture .christain-culture-information p {
+        font-size: 20px;
+    }
+
+    .footer-email {
+        display: block;
+        height: 20vh;
+        width: 100%;
+        padding: 1.3% 0%;
+        position: relative;
+        text-align: center;
+    }
+
+    .footer-email svg {
+        position: absolute;
+        top: 10px;
+        left: 7px;
+    }
+
+    .footer-email h6 {
+        margin-left: 20px;
+        font-size: 13px;
+    }
+
+    .footer-email button {
+        width: 23%;
+        font-weight: bold;
+    }
+
+    .footer-email input {
+        width: 60%;
+        margin-left: 2%;
+    }
+
+    .footer-main {
+        display: block;
+
+        height: 225vh;
+    }
+
+    .footer-main-child-3 {
+        width: 100%;
+        height: 80vh;
+    }
+
+    .footer-main-child-2 {
+        width: 60%;
+        margin: auto;
+        height: 70vh;
+        margin-left: 30px;
+    }
+
+    .footer-main-child-1 {
+        width: 60%;
+        margin: auto;
+        margin-left: 30px;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        padding: 15px 0px;
+        font-size: 12px;
+    }
+
+
+
+
+
+
+
+
+
+
+    #nav-1440px {
+        display: none;
+    }
+
+    #nav-768px {
+        height: 8vh;
+        background-color: #dd9933;
+        width: 100%;
+        display: block;
+        position: relative;
+    }
+
+    #nav-768px ul li ul li a {
+        background-color: white;
+        border-top: 1px solid black;
+        padding: 10px 55px;
+        border-bottom: 1px solid transparent;
+    }
+
+    #nav-768px ul li ul li {
+        height: 8vh;
+
+    }
+
+    #nav-768px ul li ul li:nth-child(10) a {
+        /* background-color: aqua; */
+        padding: 12px 47px;
+
+    }
+
+    #nav-768px ul li ul li:nth-child(1) a {
+        border: none;
+    }
+
+    .fixed-button {
+        width: 65px;
+        height: 65px;
+    }
+
+    .fixed-button button {
+        width: 50px;
+        height: 50px;
+    }
+
+
+
+
+
+
+    /* =====about=responsive===== */
+    .about-section {
+        height: 242vh;
+    }
+
+    .about-section .about-parent {
+        width: 85%;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .about-img {
+        margin-right: 0px;
+        margin-bottom: 50px;
+        margin-top: 20px;
+    }
+
+    .core-values-section {
+        height: 177vh;
+    }
+
+    .core-values-section .core-values-parent {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .core-values-section .core-values-parent .core-values-parent-col {
+        margin-top: 20px;
+    }
+
+    .our-journey-section {
+        height: 110vh;
+        padding: 18px 0px;
+    }
+
+    .our-journey-section .our-journey-parent {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .our-journey-section .our-journey-parent .our-journey-parent-col {
+        border-left: none;
+        border-top: 1px solid #cc7c05;
+        padding: 20px 40px;
+    }
+
+    .comments-section {
+        height: 155vh;
+    }
+
+    .comments-section .comments-parent {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        column-gap: 0px;
+    }
+
+    .comments-section .comments-parent .comments-parent-col {
+        margin-top: 20px;
+    }
+
+    .about-button-group {
+        display: flex;
+    }
+
+    .about-information .about-button-group button {
+        padding: 5px 9px;
+    }
+
+    .about-img {
+        height: 70vh;
+    }
+
+    .about-img img {
+        height: 70vh;
+    }
+
+
+
+
+
+
+
+
+
+
+
+    /* ====muslim=responsive==== */
+.muslim-banner-section,.hindu-banner-section,.christian-banner-section{
+    width: 100%;
+    height: 30vh;
+}
+.muslim-banner-section .img,.hindu-banner-section .img,.christian-banner-section .img{
+    height: 20vh;
+    width: 100%;
+}
+.islamic-celebrations{
+    height: 210vh;
+}
+.islamic-celebrations-parent {
+    width: 85%;
+    margin: auto;
+    height: 200vh;
+    background-color: var(--white-smoke-color);
+    padding: 20px 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column; 
+    gap: 0px;
+    border: 1px solid var(--primary-color);
+    transition: 0.3s;
+}
+.islamic-celebrations-parent .child-2 {
+    margin-right: 0; 
+    width: 100%; 
+    max-width: fit-content; 
+    margin: 0 auto; 
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 40px;
+}
+
+
+
+
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col{
+    display: block;
+    height: 95vh;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-date-month{
+    width: 100%;
+    height: 20vh;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-information{
+    width: 100%;
+    height: 43vh;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .full-detail-button{
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid white;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .full-detail-button button{
+    letter-spacing: 5px;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col:hover{
+    transform: translateY(-5px);
+}
+.muslim-festival-section{
+    height: 630vh;
+}
+.footer-email svg{
+    display: none;
+}
+.footer-email h6{
+    margin-left: 0%;
+    margin: 10px 3%;
+
+}
+
+
+
+.eid-ul-fitr-information-section{
+    height: 240vh;
+}    
+
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent{
+    height: 230vh;
+    width: 80%;
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-heading{
+    height: 40vh;
+}
+}
+
+
+
+
+
+
+@media (max-width: 390px) {
+    .about-information .about-button-group button {
+        padding: 5px 8px;
+        font-size: 12px;
+    }
+
+    .about-section {
+        height: 255vh;
+    }
+    .our-journey-section {
+        height: 115vh;
+    }
+    .comments-section {
+        height: 167vh;
+    }
+    .culture-information-section {
+        height: 910vh;
+    }
+
+    .culture-information-section .muslim-culture .muslim-culture-information,
+    .culture-information-section .hindu-culture .hindu-culture-information,
+    .culture-information-section .christain-culture .christain-culture-information {
+        background-color: var(--white-smoke-color);
+        height: 170vh;
+    }
+
+    .culture-information-section .muslim-culture,
+    .culture-information-section .hindu-culture,
+    .culture-information-section .christain-culture {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        height: 300vh;
+    }
+    .footer-email svg {
+        display: none;
+    }
+        .footer-email h6{
+        margin-left: 0px;
+        margin: 5px 10px;
+    }
+    .footer-email{
+        height: 17vh;
+    }
+    .footer-main-child-3{
+        height: 90vh;
+    }
+.islamic-celebrations{
+    height: 215vh;
+}
+.islamic-celebrations-parent {
+    width: 85%;
+    margin: auto;
+    height: 205vh;
+    background-color: var(--white-smoke-color);
+    padding: 20px 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    border: 1px solid var(--primary-color);
+    transition: 0.3s;
+}
+.islamic-celebrations-parent .child-2 {
+    margin-right: 0; 
+    width: 100%; 
+    max-width: fit-content;
+    margin: 0 auto; 
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+}
+
+.eid-ul-fitr-information-section{
+    height: 245vh;
+}    
+
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent{
+    height: 235vh;
+    width: 80%;
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-heading{
+    height: 40vh;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 375px) {
+    .banner-section {
+        height: 45vh;
+    }
+
+    .religion-list-section h2,
+    .culture-information-section h2,
+    .brand-section h2 {
+        font-size: 25px;
+    }
+
+    .culture-information-section {
+        height: 890vh;
+    }
+
+    .culture-information-section .muslim-culture .muslim-culture-information,
+    .culture-information-section .hindu-culture .hindu-culture-information,
+    .culture-information-section .christain-culture .christain-culture-information {
+        background-color: var(--white-smoke-color);
+        height: 165vh;
+    }
+
+    .culture-information-section .muslim-culture,
+    .culture-information-section .hindu-culture,
+    .culture-information-section .christain-culture {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        height: 293vh;
+    }
+
+    .footer-email {
+        height: 15vh;
+        padding: 5px 0px;
+    }
+
+    .footer-email button {
+        width: 33%;
+        font-weight: bold;
+    }
+
+    .footer-email input {
+        width: 50%;
+        margin-left: 2%;
+    }
+
+    .footer-main-child-3 {
+        height: 90vh;
+    }
+
+    .footer-main-child-2 {
+        height: 65vh;
+    }
+
+    .footer-main .footer-main-child-1 ul li:nth-of-type(2) svg,
+    #nav-1440 {
+        display: none;
+    }
+
+    #nav-768px {
+        height: 8vh;
+        background-color: #dd9933;
+        width: 100%;
+        display: block;
+        position: relative;
+    }
+
+    #nav-768px ul li ul li a {
+        background-color: white;
+        border-top: 1px solid black;
+        padding: 10px 55px;
+        border-bottom: 1px solid transparent;
+    }
+
+    #nav-768px ul li ul li {
+        height: 8vh;
+
+    }
+
+    #nav-768px ul li ul li:nth-child(10) a {
+        /* background-color: aqua; */
+        padding: 12px 47px;
+
+    }
+
+    #nav-768px ul li ul li:nth-child(1) a {
+        border: none;
+    }
+
+    .footer-main .footer-main-child-1 ul li:nth-of-type(2) svg {
+        display: none;
+    }
+
+    .footer-email svg {
+        display: none;
+    }
+
+    .footer-email h6 {
+        margin: 3px 10px;
+    }
+
+
+
+
+    /* =======about=responsive====== */
+    .about-section {
+        height: 250vh;
+    }
+
+    .about-section .about-parent {
+        width: 85%;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .about-img {
+        margin-right: 0px;
+        margin-bottom: 50px;
+        margin-top: 20px;
+    }
+
+    .about-img {
+        height: 63vh;
+    }
+
+    .about-img img {
+        height: 63vh;
+    }
+
+    .about-information .about-button-group button {
+        padding: 5px 8px;
+        font-size: 12px;
+    }
+
+    .our-journey-section {
+        height: 115vh;
+    }
+
+    .comments-section {
+        height: 167vh;
+    }
+
+    .islamic-celebrations{
+    height: 220vh;
+}
+.islamic-celebrations-parent {
+    width: 85%;
+    margin: auto;
+    height: 210vh;
+    background-color: var(--white-smoke-color);
+    padding: 20px 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    border: 1px solid var(--primary-color);
+    transition: 0.3s;
+}
+.islamic-celebrations-parent .child-2 {
+    margin-right: 0; 
+    width: 100%; 
+    margin: 0px; 
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+}
+
+.eid-ul-fitr-information-section{
+    height: 245vh;
+}    
+
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent{
+    height: 235vh;
+    width: 80%;
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-heading{
+    height: 40vh;
+}
+}
+
+
+
+
+
+@media (max-width: 360px) {
+    .culture-information-section .muslim-culture .muslim-culture-information,
+    .culture-information-section .hindu-culture .hindu-culture-information,
+    .culture-information-section .christain-culture .christain-culture-information {
+        background-color: var(--white-smoke-color);
+        height: 195vh;
+    }
+
+    .culture-information-section .muslim-culture,
+    .culture-information-section .hindu-culture,
+    .culture-information-section .christain-culture {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        height: 318vh;
+
+    }
+
+    .culture-information-section {
+        height: 980vh;
+    }
+    .footer-email svg {
+        display: none;
+    }
+    .footer-email h6{
+        margin-left: 0px;
+    }
+
+    /* =====about=responsive===== */
+    .our-journey-section {
+        height: 122vh;
+    }
+
+    .about-img {
+        height: 60vh;
+    }
+
+    .about-img img {
+        height: 60vh;
+    }
+
+    .islamic-celebrations-parent{
+        height: 205vh;
+    }
+    .islamic-celebrations{
+        height: 215vh;
+    }
+    .islamic-celebrations{
+    height: 230vh;
+}
+.islamic-celebrations-parent {
+    width: 85%;
+    margin: auto;
+    height: 220vh;
+    background-color: var(--white-smoke-color);
+    padding: 20px 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    border: 1px solid var(--primary-color);
+    transition: 0.3s;
+}
+.islamic-celebrations-parent .child-2 {
+    margin-right: 0; 
+    width: 100%; 
+    max-width: fit-content;
+    margin: 0 auto; 
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+}
+
+.eid-ul-fitr-information-section{
+    height: 265vh;
+}    
+
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent{
+    height: 255vh;
+    width: 80%;
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-heading{
+    height: 45vh;
+}
+}
+
+
+
+
+@media (max-width: 320px) {
+    .banner-section {
+        height: 38vh;
+    }
+
+    .religion-list-section h2,
+    .culture-information-section h2,
+    .brand-section h2 {
+        font-size: 25px;
+    }
+
+
+
+    .culture-information-section {
+        height: 975vh;
+    }
+
+    .culture-information-section .muslim-culture .muslim-culture-information,
+    .culture-information-section .hindu-culture .hindu-culture-information,
+    .culture-information-section .christain-culture .christain-culture-information {
+        background-color: var(--white-smoke-color);
+        height: 185vh;
+    }
+
+    .culture-information-section .muslim-culture,
+    .culture-information-section .hindu-culture,
+    .culture-information-section .christain-culture {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        height: 313vh;
+
+    }
+
+    .culture-information-section .hindu-culture {
+        height: 340vh;
+    }
+
+    .culture-information-section .hindu-culture .hindu-culture-information {
+        height: 205vh;
+    }
+
+    .footer-email svg {
+        display: none;
+    }
+
+    .footer-email {
+        height: 17vh;
+        padding: 10px 0px;
+    }
+
+    .footer-email h6 {
+        margin: 0px 10px;
+        margin-bottom: 7px;
+    }
+
+    .footer-email button {
+        width: 33%;
+        font-weight: bold;
+    }
+
+    .footer-email input {
+        width: 50%;
+        margin-left: 2%;
+    }
+
+    .footer-main {
+        height: 260vh;
+    }
+
+    .footer-main-child-3 {
+        height: 120vh;
+    }
+
+    .footer-main-child-2 {
+        height: 65vh;
+        width: 80%;
+        margin-left: 0px;
+    }
+
+    .footer-main-child-1 {
+        width: 80%;
+        margin-left: 0px;
+    }
+
+    .footer-main .footer-main-child-1 ul li:nth-of-type(2) svg {
+        display: none;
+    }
+
+
+    #nav-768px {
+        height: 8vh;
+        background-color: #dd9933;
+        width: 100%;
+        display: block;
+        position: relative;
+    }
+
+    #nav-768px ul li ul li a {
+        background-color: white;
+        border-top: 1px solid black;
+        padding: 10px 55px;
+        border-bottom: 1px solid transparent;
+    }
+
+    #nav-768px ul li ul li {
+        height: 8vh;
+
+    }
+
+    #nav-768px ul li ul li:nth-child(10) a {
+        /* background-color: aqua; */
+        padding: 12px 47px;
+
+    }
+
+    #nav-768px ul li ul li:nth-child(1) a {
+        border: none;
+    }
+
+    .fixed-button {
+        width: 60px;
+        height: 60px;
+    }
+
+    .fixed-button button {
+        width: 45px;
+        height: 45px;
+    }
+
+    /* ======about=responsive====== */
+    .about-section {
+        height: 288vh;
+    }
+
+    .core-values-section {
+        height: 195vh;
+    }
+
+    .our-journey-section {
+        height: 133vh;
+    }
+
+    .about-information .about-button-group button {
+        padding: 5px 6px;
+        font-size: 10px;
+    }
+    .islamic-celebrations-parent{
+        height: 235vh;
+    }
+    .islamic-celebrations{
+        height: 247vh;
+    }
+
+    .content-box
+
+       .islamic-celebrations{
+    height: 258vh;
+}
+.islamic-celebrations-parent {
+    width: 85%;
+    margin: auto;
+    height: 245vh;
+    background-color: var(--white-smoke-color);
+    padding: 20px 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    border: 1px solid var(--primary-color);
+    transition: 0.3s;
+}
+.islamic-celebrations-parent .child-2 {
+    margin-right: 0; 
+    width: 100%; 
+    max-width: fit-content; 
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+}
+
+.eid-ul-fitr-information-section{
+    height: 275vh;
+}    
+
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent{
+    height: 265vh;
+    width: 80%;
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-heading{
+    height: 45vh;
+}
+}

@@ -1,0 +1,1105 @@
+:root{
+    --light-color : #fff;
+    --dark-color : #000000;
+    --primary-color : #dd9933;
+    --white-smoke-color: whitesmoke;
+    --shadow-color : rgb(29, 27, 27);
+    --text-color : rgb(87, 83, 83);
+    --whatsapp-color : rgb(19, 145, 19);
+    --shadow-light-color: rgb(204, 199, 199);
+    --primary-text-color: #cc7c05;
+}
+@font-face {
+    font-family: 'lato';
+    src: url("../font/Lato-Black.ttf");
+}
+*{
+    margin: 0px;
+    font-family: 'lato','sans-serif';
+}
+body{
+    position: relative;
+    animation: page-load 1s;
+}
+/* ====page=animation==== */
+@keyframes page-load {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+/* ====whatsapp=fixed=button==== */
+.fixed-button{
+    width: 85px;
+    height: 85px;
+    background-color: var(--whatsapp-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    position: fixed;
+    top: 82%;
+    right: 1.5%;
+    z-index: 1001;
+    transition: 0.5s;
+}
+.fixed-button button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--whatsapp-color);
+    border: none;
+}
+.fixed-button:hover{
+    top: 81.5%;
+    right: 1.5%;
+    box-shadow: 0px 0px 50px rgb(8, 119, 8);
+}
+
+/* ===header==title=1=== */
+.header-title{
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    /* display: flex;
+    justify-content: center; */
+    padding: 2px;
+    height: 3.5vh;
+    text-align: center;
+}
+.header-title h1{
+    font-size: 15px;
+    text-transform: capitalize;
+    font-weight: normal;
+}
+
+/* ===header==title=2=== */
+.header-title-2{
+    display: flex;
+    height: 13vh;
+    column-gap: 0px;
+    background-color: var(--secondary-color);
+}
+.child-1{
+    z-index: 2;
+    width: 78%;
+    height: 13vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 25px;
+}
+.logo{
+    height: 9vh;
+    background-image: url("../images/logo.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 23%;
+    cursor: pointer;
+}
+.input{
+    width: 58%;
+    display: flex;
+    border: 3px solid;
+    border-radius: 5px;
+    border-color: var(--primary-color);
+}
+.input input{
+    height: 6vh;
+    width: 100%;
+    border: none;
+    padding-left: 7px;
+}
+
+.input button{
+    width: 9%;
+    border: none;
+    background-color: var(--primary-color);
+    cursor: pointer;
+}
+input:focus{
+    outline: none;
+}
+
+
+.child-2{
+    
+    width: 18%;
+    display: flex;
+    align-items: center;
+}
+
+.child-2 .account{
+    
+    display: block;
+    
+    width: 37%;
+    height: 10vh;
+    
+}
+.child-2 .account svg{
+    display: block;
+    width: 34%;
+    
+    margin: auto;
+    height: 7vh;
+    
+    
+}
+.child-2 .shopping-cart{
+    
+    width: 45%;
+    height: 10vh;
+}
+
+.child-2 .shopping-cart svg{
+    display: block;
+    margin: auto;
+    width: 30%;
+    height: 7vh;
+    
+}
+.account h6 , .shopping-cart h6{
+    display: flex;
+    justify-content: center;
+    text-transform: capitalize;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+.child-2 .account svg, .shopping-cart svg{
+    cursor: pointer;
+}
+
+/* ===nav==bar=== */
+#nav-768px{
+    display: none;
+}
+header nav{
+    height: 8vh;
+    background-color: var(--primary-color);
+    border: 1px solid;
+    border-color: var(--primary-color);
+    border-bottom-color: var(--dark-color);    
+}
+nav ul {
+    list-style: none;
+    display: flex; 
+    margin-left: 35px;     
+    
+}
+nav ul li {
+    position: relative;
+    padding: 0px 10px;
+    cursor: pointer;
+    height: 7.7vh;
+    transition: 0.5s;
+}
+nav ul li a {
+    text-decoration: none;
+    color: var(--light-color); 
+    display: block;
+    padding: 10px;
+    text-transform: capitalize;
+    font-size: 18px;
+}
+.dropdown-menu {
+    display: none;
+    position: absolute; 
+    top: 100%;          
+    left: 0;
+    background: var(--light-color);
+    box-shadow: 0 4px 10px var(--shadow-color);
+    z-index: 999;       
+    list-style: none;
+}
+.dropdown-menu li {
+    width: 100%;
+    height: 7.5vh;
+    padding: 0px 0px;
+}
+.dropdown-menu li:hover{
+    background-color: var(--light-color);
+    /* padding: 0px 0px; */
+}
+.dropdown-menu li a {
+    padding: 10px 67px;
+    color: var(--dark-color);
+    border-bottom: 1px solid var(--dark-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dropdown-menu li:nth-child(3) a{
+    border: transparent;
+}
+.dropdown-menu li a:hover {
+    background: #f4f4f4;
+}
+.has-dropdown:hover .dropdown-menu {
+    display: block;
+    border-radius: 0px;
+}
+
+header nav li:hover{
+    background-color: var(--dark-color);
+}
+
+
+
+/* ===main=working=start=== */
+
+.banner-section{
+    width: 100%;
+    height: 130vh;
+}
+
+/* ===religion=list=section=== */
+
+.religion-list-section{
+    height: 105vh;
+}
+.religion-list-section h2,.culture-information-section h2 , .brand-section h2{
+    text-align: center;
+    text-shadow: 0px 0px 8px var(--shadow-color);
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.religion-list-parent{
+    margin: auto;
+    width: 85%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    column-gap: 30px;
+    margin-top: 30px;
+}
+.religion-list-parent .religion-list-parent-col{
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.5s;
+    text-decoration: none;
+    color: var(--light-color);
+}
+.religion-list-parent .religion-list-parent-col .religion-list-parent-col-img h2{
+    padding-top: 30px;
+    box-shadow: none;
+}
+.religion-list-parent .religion-list-parent-col:nth-child(1) .religion-list-parent-col-img{
+    height: 80vh;
+    background-image: url("../images/masjid.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: 0.5s;
+}
+.religion-list-parent .religion-list-parent-col:nth-child(2) .religion-list-parent-col-img{
+    height: 80vh;
+    background-image: url("../images/mandir.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: 0.5s;
+}
+.religion-list-parent .religion-list-parent-col:nth-child(3) .religion-list-parent-col-img{
+    height: 80vh;
+    background-image: url("../images/church.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: 0.5s;
+} 
+.religion-list-parent .religion-list-parent-col:hover .religion-list-parent-col-img{
+    transform: scale(1.1);
+}
+.religion-list-parent .religion-list-parent-col:hover{
+    box-shadow: 0px 0px 100px 10px var(--shadow-light-color);
+}
+
+
+
+/* ===culture=information=== */
+.culture-information-section{
+    height: 365vh;
+}
+
+.culture-information-section .muslim-culture , .culture-information-section .hindu-culture , .culture-information-section .christain-culture{
+    width: 85%;
+    height: 115vh;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top: 35px;
+}
+.culture-information-section .hindu-culture , .culture-information-section .christain-culture{
+    margin-top: 0px;
+}
+.culture-information-section .muslim-culture .muslim-culture-information p , .culture-information-section .hindu-culture .hindu-culture-information p , .culture-information-section .christain-culture .christain-culture-information p{
+    font-size: 25px;
+    padding: 10px 20px;
+    color: var(--text-color);
+}
+.culture-information-section .muslim-culture .muslim-culture-information , .culture-information-section .hindu-culture .hindu-culture-information , .culture-information-section .christain-culture .christain-culture-information{
+    background-color: var(--white-smoke-color);
+    height: 115vh;
+}
+
+.culture-information-section .muslim-culture .muslim-culture-img{
+    background-image: url("../images/muslim-culture.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 115vh;
+}
+.culture-information-section .hindu-culture .hindu-culture-img{
+    background-image: url("../images/hindu-culture.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 115vh;
+}
+.culture-information-section .christain-culture .christain-culture-img{
+    background-image: url("../images/christain-culture.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 115vh;
+}
+
+
+
+/* ===featured==brand=== */
+
+.brand-section{
+    height: 50vh;
+}
+.brand-section .logo-slider .logos-wrapper img{
+    height: 150px;
+    width: 150px;
+}
+.logo-slider {
+  overflow: hidden; 
+  background: var(--light-color);
+  white-space: nowrap;
+  width: 85%;
+  margin: auto;
+}
+
+.logos-wrapper {
+  display: inline-block;
+  animation: 20s slide infinite linear; 
+}
+
+.logos-wrapper img {
+  height: 50px;
+  margin: 0 40px;
+}
+
+
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%); 
+  }
+}
+
+.logo-slider:hover .logos-wrapper {
+  animation-play-state: paused;
+}
+.brand-section .horizontal-line{
+    height: 8vh;
+    width: 100%;
+    position: relative;
+}
+.brand-section .horizontal-line hr{
+    width: 85%;
+    position: absolute;
+    top: 0px;
+    right: 7.7%;
+}
+
+/* ========footer======== */
+/* =======footer====email====== */
+.footer-email{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--dark-color);
+    height: 10vh;
+    width: 100%;
+    column-gap: 10px;
+}
+.footer-email svg{
+    display: flex;
+}
+.footer-email h6{
+    margin-top: 10px;
+    color: var(--primary-color);
+}
+.footer-email button{
+    background-color: var(--primary-color);
+    cursor: pointer;
+    height: 6vh;
+    border: none;
+    border-radius: 5px;
+    width: 9%;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 15px;
+    margin-left: 10px;
+    transition: 0.6s;
+}
+
+.footer-email input{
+    height: 5vh;
+    border: none;
+    width: 26%;
+    padding-left: 7px;
+}
+.footer-email button:hover{
+    background-color: var(--primary-text-color);
+    
+}
+/* ===footer==main=== */
+
+.footer-main{
+    background-color: var(--primary-color);
+    height: 60vh;
+    display: flex;
+    border-bottom: 2px solid;
+}
+/* ========footer=main=child=3=========== */
+.footer-main-child-3{
+    
+    height: 59.6vh;
+    width: 45%;
+    padding: 36px 99.5px;
+    
+    
+}
+.footer-main-child-3 p:nth-child(1){
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: var(--dark-color);
+    margin-bottom: 18px;
+}
+.footer-main-child-3 p{
+    
+    color: var(--light-color);
+    word-spacing: 3px;
+    text-align: center;
+}
+/* ========footer=main=child=1======== */
+.footer-main-child-1{
+    height: 59.6vh;
+    width: 30%;
+    padding: 35px 0px;
+}
+.footer-main .footer-main-child-1 ul li , .footer-main .footer-main-child-2 ul li{
+    display: flex;
+    margin-left: 15%;
+    color: var(--light-color);
+    list-style: none;
+}
+
+.footer-main .footer-main-child-1 ul li:nth-child(1){
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: var(--dark-color);
+}
+.footer-main .footer-main-child-1 .social-link{
+    width: 63%;
+    margin: auto;
+}
+.footer-main .footer-main-child-1 .social-link button{
+    width: 35px;
+    height: 35px;
+    background-color: var(--primary-color);
+    border: none;
+}
+
+.footer-main .footer-main-child-1 .social-link button:nth-child(1){
+    width: 27px;
+    height: 27px;
+}
+
+/* ========footer=main=child=2======== */
+.footer-main .footer-main-child-2 ul li:nth-child(1){
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-left: 14%;
+    color: var(--dark-color);
+}
+.footer-main-child-2{
+    width: 20%;
+    padding: 35px 0px;
+    height: 59.6vh;
+}
+
+.footer-main .footer-main-child-2 ul li a{
+    text-decoration: none;
+    
+    color: var(--light-color);
+    text-transform: capitalize;
+    padding: 5px 0px;
+}
+.footer-main .footer-main-child-2 ul li a:hover{
+    color: black;
+}
+
+/* ========footer==bottom======== */
+.footer-bottom{
+    background-color: var(--primary-color);
+    padding: 30px 120px;
+    color: var(--light-color);
+    text-transform: capitalize;
+}
+
+
+
+/* ===========================
+======About=Page===========
+=========================== */
+
+.about-section{
+    height: 115vh;
+    padding: 4% 0%;
+    background-color: var(--light-color);
+}
+.about-section .about-parent{
+    height: 90vh;
+    width: 85%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    column-gap: 20px;
+}
+
+.about-img{
+    height: 91vh;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-right: 50px;
+}
+
+
+/* =====About=information==== */
+.about-information{
+    height: 80vh;
+    padding-top: 8.4px;
+}
+.about-information .our-story-tag{
+    color: var(--light-color);
+    text-transform: uppercase;
+    background-color: var(--primary-text-color);
+    padding: 10px;
+    border-radius: 50px;
+    display: inline;
+}
+.about-information h2{
+    color: var(--primary-text-color);
+    font-size: 40px;
+    text-transform: capitalize;
+}
+.about-information p{
+    color: var(--primary-text-color);
+}
+
+
+
+.key-stats{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.key-stats p{
+    text-transform: capitalize;
+    color: var(--primary-text-color);
+}
+
+
+/* ====About=information=button=group==== */
+
+.about-information .about-button-group button{
+    padding: 5px 15px;
+    background-color: var(--whatsapp-color);
+    border: none;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+.about-information .about-button-group button:nth-child(2){
+    margin-left: 10px;
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+.about-information .about-button-group button:nth-child(3){
+    margin-left: 10px;
+    background-color: rgb(47, 47, 204);
+}
+.about-information .about-button-group button a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 5px;
+    text-transform: capitalize;
+    text-decoration: none;
+    color: var(--light-color);
+}
+.about-information .about-button-group button a div:nth-child(1){
+    height: 20px;
+    width: 20px;
+    display: flex;
+}
+.about-information .about-button-group button:nth-child(1):hover{
+    background-color: green;
+    transform: translateY(-3px);
+}
+.about-information .about-button-group button:nth-child(2):hover , .about-information .about-button-group button:nth-child(3):hover{
+    transform: translateY(-3px);
+    background-color: blue;
+}
+
+
+.about-location{
+    margin-top: 15px;
+    width: 50%;
+    height: 3vh;
+    display: flex;
+}
+.about-location p{
+    color: var(--primary-text-color);
+    margin-left: 5px;
+    text-transform: capitalize;
+}
+
+
+
+/* ======================
+====core=values=======
+====================== */
+.core-values-section{
+    height: 75vh;
+}
+.core-values-section h2{
+    color: var(--primary-text-color);
+    text-decoration: underline;
+    text-transform: uppercase;
+    font-size: 40px;
+    text-align: center;
+}
+.core-values-section .core-values-parent{
+    padding-top: 40px;
+    height:50vh;
+    width: 85%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    column-gap: 25px;
+}
+.core-values-section .core-values-parent .core-values-parent-col{
+    background-color: var(--white-smoke-color);
+    border: 1px solid var(--primary-text-color);
+    border-radius: 10px;
+    padding: 50px 20px;
+    transition: 0.3s;
+}
+.core-values-section .core-values-parent .core-values-parent-col:hover{
+    transform: translateY(-5px);
+}
+.core-values-section .core-values-parent .core-values-parent-col h4{
+    text-align: center;
+    text-transform: capitalize;
+    color: var(--primary-text-color);
+}
+.core-values-section .core-values-parent .core-values-parent-col p{
+    margin: auto;
+    text-align: center;
+    color: var(--primary-text-color);
+}
+
+/* ====our=journey====
+=================== */
+.our-journey-section{
+    background-color: var(--dark-color);
+    height: 45vh;
+    padding: 18px 0px;
+}
+.our-journey-section h2{
+    text-align: center;
+    font-size: 35px;
+    text-transform: uppercase;
+    color: var(--light-color);
+    margin: 25px 0px;
+}
+.our-journey-section .our-journey-parent{
+    background-color: var(--dark-color);
+    height: 15vh;
+    width: 85%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.our-journey-section .our-journey-parent .our-journey-parent-col{
+    background-color: var(--dark-color);
+    color: var(--light-color);
+    border-left: 1px solid var(--primary-text-color);
+    padding: 0px 40px;
+}
+.our-journey-section .our-journey-parent .our-journey-parent-col:nth-child(1){
+    border-color: transparent;
+}
+.our-journey-section .our-journey-parent .our-journey-parent-col h4{
+    text-align: center;
+    text-transform: capitalize;
+    color: var(--light-color);
+}
+.our-journey-section .our-journey-parent .our-journey-parent-col p{
+    text-align: center;
+    color: var(--light-color);
+}
+/* ===comments=section===
+====================== */
+.comments-section{
+    height: 60vh;
+    margin-top: 45px;
+}
+.comments-section h2{
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--primary-text-color);
+    padding: 30px;
+    text-decoration: underline;
+}
+.comments-section .comments-parent{
+    width: 85%;
+    height: 32vh;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    column-gap: 25px;
+}
+.comments-section .comments-parent .comments-parent-col{
+    background-color: var(--white-smoke-color);
+    padding: 40px 20px;
+    border-radius: 10px;
+    border: 1px solid var(--primary-text-color);
+    transition: 0.3s;
+}
+.comments-section .comments-parent .comments-parent-col:hover{
+    transform: translateY(-5px);
+}
+.comments-section .comments-parent .comments-parent-col h4{
+    text-align: center;
+    text-transform: capitalize;
+    color: var(--primary-text-color);
+}
+.comments-section .comments-parent .comments-parent-col p{
+    text-align: center;
+    color: var(--primary-text-color);
+
+}
+/* =============================
+=======Muslim=page===========
+============================= */
+
+.muslim-banner-section,.hindu-banner-section,.christian-banner-section{
+    width: 100%;
+    height: 90vh;
+}
+.muslim-banner-section .img{
+    background-image: url("../images/muslim-banner.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;
+    width: 100%;
+}
+.hindu-banner-section .img{
+    background-image: url("../images/hindu-banner.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;
+    width: 100%;
+}
+.christian-banner-section .img{
+    background-image: url("../images/christian-banner.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;
+    width: 100%;
+}
+
+/* =================================
+===Muslim=about=celebration=information=== */
+
+.islamic-celebrations{
+    height: 60vh;
+}
+
+.islamic-celebrations-parent {
+    width: 85%;
+    margin: auto;
+    background-color: var(--white-smoke-color); 
+    padding: 20px 50px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    border: 1px solid var(--primary-color);
+    transition: 0.3s;
+}
+.islamic-celebrations-parent:hover{
+    transform: translateY(-5px);
+    box-shadow: 0px 0px 100px 1px var(--shadow-light-color);
+}
+.content-box {
+    flex: 1;
+}
+
+.content-box h2 {
+    margin-bottom: 20px;
+    margin-left: 20px;
+    color: var(--primary-color);
+    text-transform: capitalize;
+}
+
+.content-box p {
+    color: var(--primary-color);
+    line-height: 1.6;
+    font-size: 16px;
+    margin-left: 20px;
+}
+
+.islamic-celebrations-parent .child-2 {
+    margin-right: 20px;
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    
+}
+
+.stat-card {
+    background-color: var(--light-color); 
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid var(--primary-color);
+}
+
+.stat-card h3 {
+    font-size: 32px;
+    color: var(--primary-color);
+}
+
+.stat-card p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+
+
+/* ==============================
+=====Muslim=festival=list===== */
+.muslim-festival-section{
+    width: 100%;
+    height: 197vh;
+}
+.muslim-festival-section .muslim-festival-parent{
+    width: 85%;
+    height: 132vh;
+    margin: auto;
+}
+.muslim-festival-section .muslim-festival-parent .all-islamic-festival-tag{
+    color: var(--primary-color);
+    text-transform: uppercase;
+    background-color: var(--white-smoke-color);
+    padding: 5px 10px;
+    border-radius: 50px;
+    display: inline;
+    font-size: 12px;
+    letter-spacing: 1px;
+    border: 1px solid var(--primary-color);
+}
+
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col{
+    height: 25vh;
+    margin-top: 40px;
+    border-radius: 20px;
+    display: flex;
+    overflow: hidden;
+    border: 1px solid var(--primary-color);
+    transition: 0.3s;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-date-month{
+    width: 10%;
+    background-color: var(--primary-color);
+    height: 25vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-date-month p{
+    color: var(--light-color);
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-information{
+    width: 75%;
+    background-color: var(--white-smoke-color);
+    height: 25vh;
+    padding: 15px 15px;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-information h4{
+    text-transform: capitalize;
+    color: var(--primary-color);
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-information p{
+    font-size: 13px;
+    color: var(--primary-color);
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .full-detail-button{
+    width: 15%;
+    height: 25vh;
+    padding: 20px 0px;
+    border-left: 2px solid var(--light-color);
+    background-color: var(--white-smoke-color);
+}
+
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-information .major-festival-tag,
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-information .worldwide-tag,
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-information .day-tag{
+    display: inline;
+    border: 1px solid var(--primary-color);
+    background-color: var(--light-color);
+    color: var(--primary-color);
+    border-radius: 40px;
+    font-size: 12px;
+    text-transform: capitalize;
+    padding: 2px 7px;
+}
+
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .full-detail-button .region-icon{
+    height: 60px;
+    width: 60px;
+    margin: auto;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .full-detail-button button{
+    font-size: 13px;
+    text-transform: capitalize;
+    
+    display: flex;
+    margin: auto; 
+    
+    margin-top: 12px;
+    border-radius: 10px;
+    background-color: var(--primary-color);
+    border: none;
+    transition: 0.3s;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .full-detail-button button a{
+    text-decoration: none;
+    color: var(--light-color);
+    padding: 5px 20px;
+}
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .full-detail-button button:hover{
+    background-color: #cc7c05;
+}
+
+.muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col:hover{
+    transform: translateX(7px);
+    box-shadow: 5px 0px 50px 1px var(--shadow-light-color);
+}
+
+
+
+/* ==============================
+======eid=ul-fitr=page========
+============================== */
+
+.eid-ul-fitr-information-section{
+    height: 165vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent{
+    background-color: var(--white-smoke-color);
+    width: 50%;
+    margin: auto;
+    height: 155vh;
+    border: 1px solid var(--primary-color);
+    border-radius: 30px;
+    overflow: hidden;
+    z-index: 200;
+    /* box-shadow: 0px 0px 200px 200px var(--shadow-light-color); */
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-heading{
+    background-color: var(--primary-color);
+    height: 38vh;
+    padding: 40px 40px;
+    position: relative;
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-heading .back-button{
+    background-color: var(--white-smoke-color);
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid var(--white-smoke-color);
+    position: absolute;
+    top: 10%;
+    right: 4%;
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-heading h2{
+    text-transform: capitalize;
+    color: var(--light-color);
+    margin-top: 10px;
+    font-size: 40px;
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-heading p{
+    color: var(--white-smoke-color);
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-information-parent-col{
+    height: 107vh;
+    width: 88%;
+    margin: auto;
+    padding: 50px 0px;
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-information-parent-col h4{
+    text-transform: capitalize;
+    word-spacing: 3px;
+    color: var(--primary-color);
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-information-parent-col p{
+    font-size: 13px;
+    color: var(--primary-color);
+}
+.eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-information-parent-col hr{
+    color: var(--primary-color);
+}
+.picture-blur{
+    background-image: url("../images/banner-1.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    filter: blur(8px);
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    width: 100%;
+}
