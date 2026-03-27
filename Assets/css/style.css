@@ -1,13 +1,15 @@
 :root{
     --light-color : #fff;
     --dark-color : #000000;
-    --primary-color : #dd9933;
+    /* --primary-color : #eb8d00; */
+    --primary-color : #700606;
+    /* --primary-color : #0300ca; */
     --white-smoke-color: whitesmoke;
     --shadow-color : rgb(29, 27, 27);
     --text-color : rgb(87, 83, 83);
     --whatsapp-color : rgb(19, 145, 19);
     --shadow-light-color: rgb(204, 199, 199);
-    --primary-text-color: #cc7c05;
+    --primary-text-color: #550000;
 }
 @font-face {
     font-family: 'lato';
@@ -18,7 +20,7 @@
     font-family: 'lato','sans-serif';
 }
 body{
-    position: relative;
+    /* position: relative; */
     animation: page-load 1s;
 }
 /* ====page=animation==== */
@@ -62,36 +64,35 @@ body{
 .header-title{
     background-color: var(--primary-color);
     color: var(--light-color);
-    /* display: flex;
-    justify-content: center; */
-    padding: 2px;
-    height: 3.5vh;
-    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
 }
 .header-title h1{
     font-size: 15px;
     text-transform: capitalize;
     font-weight: normal;
+    margin: 2px 0px;
 }
 
 /* ===header==title=2=== */
 .header-title-2{
     display: flex;
-    height: 13vh;
     column-gap: 0px;
     background-color: var(--secondary-color);
+    padding: 13px 0px;
 }
 .child-1{
     z-index: 2;
     width: 78%;
-    height: 13vh;
     display: flex;
     justify-content: center;
     align-items: center;
     column-gap: 25px;
 }
 .logo{
-    height: 9vh;
+    padding: 20px 0px;
     background-image: url("../images/logo.webp");
     background-repeat: no-repeat;
     background-size: cover;
@@ -107,10 +108,10 @@ body{
     border-color: var(--primary-color);
 }
 .input input{
-    height: 6vh;
+    /* height: 6vh; */
     width: 100%;
     border: none;
-    padding-left: 7px;
+    padding: 8.5px 7px;
 }
 
 .input button{
@@ -125,41 +126,20 @@ input:focus{
 
 
 .child-2{
-    
-    width: 18%;
+    width: 27%;
     display: flex;
     align-items: center;
 }
 
-.child-2 .account{
-    
-    display: block;
-    
-    width: 37%;
-    height: 10vh;
-    
-}
-.child-2 .account svg{
-    display: block;
-    width: 34%;
-    
-    margin: auto;
-    height: 7vh;
-    
-    
-}
 .child-2 .shopping-cart{
-    
-    width: 45%;
-    height: 10vh;
+    width: 40%;
 }
 
 .child-2 .shopping-cart svg{
     display: block;
     margin: auto;
-    width: 30%;
-    height: 7vh;
-    
+    width: 40px;
+    height: 40px;
 }
 .account h6 , .shopping-cart h6{
     display: flex;
@@ -169,32 +149,40 @@ input:focus{
     cursor: pointer;
 }
 
-.child-2 .account svg, .shopping-cart svg{
+.shopping-cart svg{
+    cursor: pointer;
+}
+.cart-count {
+    position: absolute;
+    top: 50px;
+    right: 245px;
+    background:var(--primary-color);
+    color: var(--light-color);
+    font-size: 10px;
+    padding: 3px 6px;
+    border-radius: 50%;
     cursor: pointer;
 }
 
 /* ===nav==bar=== */
-#nav-768px{
+.nav-responsive{
     display: none;
 }
 header nav{
-    height: 8vh;
     background-color: var(--primary-color);
     border: 1px solid;
     border-color: var(--primary-color);
-    border-bottom-color: var(--dark-color);    
+    border-bottom-color: var(--dark-color);
 }
 nav ul {
     list-style: none;
     display: flex; 
-    margin-left: 35px;     
-    
+    margin: 0px 35px;     
 }
 nav ul li {
     position: relative;
     padding: 0px 10px;
     cursor: pointer;
-    height: 7.7vh;
     transition: 0.5s;
 }
 nav ul li a {
@@ -217,12 +205,10 @@ nav ul li a {
 }
 .dropdown-menu li {
     width: 100%;
-    height: 7.5vh;
     padding: 0px 0px;
 }
 .dropdown-menu li:hover{
     background-color: var(--light-color);
-    /* padding: 0px 0px; */
 }
 .dropdown-menu li a {
     padding: 10px 67px;
@@ -253,13 +239,12 @@ header nav li:hover{
 
 .banner-section{
     width: 100%;
-    height: 130vh;
 }
 
 /* ===religion=list=section=== */
 
 .religion-list-section{
-    height: 105vh;
+    margin: 80px 0px;
 }
 .religion-list-section h2,.culture-information-section h2 , .brand-section h2{
     text-align: center;
@@ -283,52 +268,55 @@ header nav li:hover{
     transition: 0.5s;
     text-decoration: none;
     color: var(--light-color);
+    position: relative;
 }
 .religion-list-parent .religion-list-parent-col .religion-list-parent-col-img h2{
-    padding-top: 30px;
     box-shadow: none;
+    position: absolute;
+    top: 7%;
+    text-align: center;
+    width: 100%;
 }
 .religion-list-parent .religion-list-parent-col:nth-child(1) .religion-list-parent-col-img{
-    height: 80vh;
     background-image: url("../images/masjid.webp");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
     transition: 0.5s;
+    padding: 220px 0px;
 }
 .religion-list-parent .religion-list-parent-col:nth-child(2) .religion-list-parent-col-img{
-    height: 80vh;
     background-image: url("../images/mandir.webp");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
     transition: 0.5s;
+    padding: 220px 0px;
 }
 .religion-list-parent .religion-list-parent-col:nth-child(3) .religion-list-parent-col-img{
-    height: 80vh;
     background-image: url("../images/church.webp");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
     transition: 0.5s;
+    padding: 220px 0px;
 } 
 .religion-list-parent .religion-list-parent-col:hover .religion-list-parent-col-img{
     transform: scale(1.1);
 }
 .religion-list-parent .religion-list-parent-col:hover{
-    box-shadow: 0px 0px 100px 10px var(--shadow-light-color);
+    box-shadow: 0px 0px 100px 5px var(--shadow-light-color);
 }
 
 
 
 /* ===culture=information=== */
 .culture-information-section{
-    height: 365vh;
+    margin: 30px 0px;
 }
 
 .culture-information-section .muslim-culture , .culture-information-section .hindu-culture , .culture-information-section .christain-culture{
     width: 85%;
-    height: 115vh;
     margin: auto;
     display: grid;
     grid-template-columns: repeat(2,1fr);
@@ -344,7 +332,6 @@ header nav li:hover{
 }
 .culture-information-section .muslim-culture .muslim-culture-information , .culture-information-section .hindu-culture .hindu-culture-information , .culture-information-section .christain-culture .christain-culture-information{
     background-color: var(--white-smoke-color);
-    height: 115vh;
 }
 
 .culture-information-section .muslim-culture .muslim-culture-img{
@@ -352,21 +339,18 @@ header nav li:hover{
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    height: 115vh;
 }
 .culture-information-section .hindu-culture .hindu-culture-img{
     background-image: url("../images/hindu-culture.webp");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    height: 115vh;
 }
 .culture-information-section .christain-culture .christain-culture-img{
     background-image: url("../images/christain-culture.webp");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    height: 115vh;
 }
 
 
@@ -374,10 +358,10 @@ header nav li:hover{
 /* ===featured==brand=== */
 
 .brand-section{
-    height: 50vh;
+    margin-top: 40px;
+    margin-bottom: 60px;
 }
 .brand-section .logo-slider .logos-wrapper img{
-    height: 150px;
     width: 150px;
 }
 .logo-slider {
@@ -386,6 +370,7 @@ header nav li:hover{
   white-space: nowrap;
   width: 85%;
   margin: auto;
+  cursor: pointer;
 }
 
 .logos-wrapper {
@@ -394,8 +379,8 @@ header nav li:hover{
 }
 
 .logos-wrapper img {
-  height: 50px;
-  margin: 0 40px;
+  padding: 0px 0px;
+  margin: 0px 40px;
 }
 
 
@@ -412,9 +397,9 @@ header nav li:hover{
   animation-play-state: paused;
 }
 .brand-section .horizontal-line{
-    height: 8vh;
     width: 100%;
     position: relative;
+    padding: 40px 0px;
 }
 .brand-section .horizontal-line hr{
     width: 85%;
@@ -430,7 +415,7 @@ header nav li:hover{
     justify-content: center;
     align-items: center;
     background-color: var(--dark-color);
-    height: 10vh;
+    padding: 10px;
     width: 100%;
     column-gap: 10px;
 }
@@ -444,7 +429,7 @@ header nav li:hover{
 .footer-email button{
     background-color: var(--primary-color);
     cursor: pointer;
-    height: 6vh;
+    padding: 7px 0px;
     border: none;
     border-radius: 5px;
     width: 9%;
@@ -456,10 +441,10 @@ header nav li:hover{
 }
 
 .footer-email input{
-    height: 5vh;
+    
     border: none;
     width: 26%;
-    padding-left: 7px;
+    padding: 5.5px 7px;
 }
 .footer-email button:hover{
     background-color: var(--primary-text-color);
@@ -469,18 +454,13 @@ header nav li:hover{
 
 .footer-main{
     background-color: var(--primary-color);
-    height: 60vh;
     display: flex;
-    border-bottom: 2px solid;
+    border-bottom: 2px solid var(--dark-color);
 }
 /* ========footer=main=child=3=========== */
 .footer-main-child-3{
-    
-    height: 59.6vh;
     width: 45%;
     padding: 36px 99.5px;
-    
-    
 }
 .footer-main-child-3 p:nth-child(1){
     font-size: 30px;
@@ -497,7 +477,6 @@ header nav li:hover{
 }
 /* ========footer=main=child=1======== */
 .footer-main-child-1{
-    height: 59.6vh;
     width: 30%;
     padding: 35px 0px;
 }
@@ -520,14 +499,13 @@ header nav li:hover{
 }
 .footer-main .footer-main-child-1 .social-link button{
     width: 35px;
-    height: 35px;
+    margin-left: 10px;
     background-color: var(--primary-color);
     border: none;
 }
 
 .footer-main .footer-main-child-1 .social-link button:nth-child(1){
     width: 27px;
-    height: 27px;
 }
 
 /* ========footer=main=child=2======== */
@@ -541,15 +519,14 @@ header nav li:hover{
 .footer-main-child-2{
     width: 20%;
     padding: 35px 0px;
-    height: 59.6vh;
 }
 
 .footer-main .footer-main-child-2 ul li a{
     text-decoration: none;
-    
     color: var(--light-color);
     text-transform: capitalize;
     padding: 5px 0px;
+    transition: 0.2s;
 }
 .footer-main .footer-main-child-2 ul li a:hover{
     color: black;
@@ -570,12 +547,13 @@ header nav li:hover{
 =========================== */
 
 .about-section{
-    height: 115vh;
-    padding: 4% 0%;
+    padding: 3% 0%;
     background-color: var(--light-color);
 }
+.banner-img{
+    object-fit: cover;
+}
 .about-section .about-parent{
-    height: 90vh;
     width: 85%;
     margin: auto;
     display: grid;
@@ -584,7 +562,6 @@ header nav li:hover{
 }
 
 .about-img{
-    height: 91vh;
     border-radius: 20px;
     overflow: hidden;
     margin-right: 50px;
@@ -593,7 +570,6 @@ header nav li:hover{
 
 /* =====About=information==== */
 .about-information{
-    height: 80vh;
     padding-top: 8.4px;
 }
 .about-information .our-story-tag{
@@ -684,7 +660,10 @@ header nav li:hover{
 ====core=values=======
 ====================== */
 .core-values-section{
-    height: 75vh;
+    margin: 50px 0px ;
+    padding: 30px 0px;
+    
+    
 }
 .core-values-section h2{
     color: var(--primary-text-color);
@@ -694,8 +673,7 @@ header nav li:hover{
     text-align: center;
 }
 .core-values-section .core-values-parent{
-    padding-top: 40px;
-    height:50vh;
+    padding-top: 45px;
     width: 85%;
     margin: auto;
     display: grid;
@@ -727,19 +705,17 @@ header nav li:hover{
 =================== */
 .our-journey-section{
     background-color: var(--dark-color);
-    height: 45vh;
-    padding: 18px 0px;
+    padding: 40px 0px;
 }
 .our-journey-section h2{
     text-align: center;
     font-size: 35px;
     text-transform: uppercase;
     color: var(--light-color);
-    margin: 25px 0px;
+    margin-bottom: 40px;
 }
 .our-journey-section .our-journey-parent{
     background-color: var(--dark-color);
-    height: 15vh;
     width: 85%;
     margin: auto;
     display: grid;
@@ -766,8 +742,7 @@ header nav li:hover{
 /* ===comments=section===
 ====================== */
 .comments-section{
-    height: 60vh;
-    margin-top: 45px;
+    margin: 50px 0px;
 }
 .comments-section h2{
     text-align: center;
@@ -778,8 +753,8 @@ header nav li:hover{
 }
 .comments-section .comments-parent{
     width: 85%;
-    height: 32vh;
     margin: auto;
+    padding-top: 20px;
     display: grid;
     grid-template-columns: repeat(3,1fr);
     column-gap: 25px;
@@ -809,23 +784,22 @@ header nav li:hover{
 ============================= */
 
 .muslim-banner-section,.hindu-banner-section,.christian-banner-section{
-    width: 100%;
-    height: 90vh;
+    margin-bottom: 80px;
 }
 .muslim-banner-section .img{
     background-image: url("../images/muslim-banner.webp");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    height: 80vh;
     width: 100%;
+    padding: 260px 0px;
 }
 .hindu-banner-section .img{
     background-image: url("../images/hindu-banner.webp");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    height: 80vh;
+    padding: 260px 0px;
     width: 100%;
 }
 .christian-banner-section .img{
@@ -833,7 +807,7 @@ header nav li:hover{
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    height: 80vh;
+    padding: 260px 0px;
     width: 100%;
 }
 
@@ -841,7 +815,7 @@ header nav li:hover{
 ===Muslim=about=celebration=information=== */
 
 .islamic-celebrations{
-    height: 60vh;
+    margin-bottom: 80px;
 }
 
 .islamic-celebrations-parent {
@@ -914,15 +888,14 @@ header nav li:hover{
 =====Muslim=festival=list===== */
 .muslim-festival-section{
     width: 100%;
-    height: 197vh;
+    margin-bottom: 50px;
 }
 .muslim-festival-section .muslim-festival-parent{
     width: 85%;
-    height: 132vh;
     margin: auto;
 }
 .muslim-festival-section .muslim-festival-parent .all-islamic-festival-tag{
-    color: var(--primary-color);
+    color: var(--primary-text-color);
     text-transform: uppercase;
     background-color: var(--white-smoke-color);
     padding: 5px 10px;
@@ -930,11 +903,10 @@ header nav li:hover{
     display: inline;
     font-size: 12px;
     letter-spacing: 1px;
-    border: 1px solid var(--primary-color);
+    border: 1px solid var(--primary-text-color);
 }
 
 .muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col{
-    height: 25vh;
     margin-top: 40px;
     border-radius: 20px;
     display: flex;
@@ -945,7 +917,6 @@ header nav li:hover{
 .muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-date-month{
     width: 10%;
     background-color: var(--primary-color);
-    height: 25vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -957,7 +928,6 @@ header nav li:hover{
 .muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-information{
     width: 75%;
     background-color: var(--white-smoke-color);
-    height: 25vh;
     padding: 15px 15px;
 }
 .muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .M-F-information h4{
@@ -970,7 +940,6 @@ header nav li:hover{
 }
 .muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .full-detail-button{
     width: 15%;
-    height: 25vh;
     padding: 20px 0px;
     border-left: 2px solid var(--light-color);
     background-color: var(--white-smoke-color);
@@ -997,10 +966,8 @@ header nav li:hover{
 .muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .full-detail-button button{
     font-size: 13px;
     text-transform: capitalize;
-    
     display: flex;
     margin: auto; 
-    
     margin-top: 12px;
     border-radius: 10px;
     background-color: var(--primary-color);
@@ -1013,7 +980,7 @@ header nav li:hover{
     padding: 5px 20px;
 }
 .muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col .full-detail-button button:hover{
-    background-color: #cc7c05;
+    background-color: var(--primary-text-color);
 }
 
 .muslim-festival-section .muslim-festival-parent .muslim-festival-parent-col:hover{
@@ -1028,26 +995,22 @@ header nav li:hover{
 ============================== */
 
 .eid-ul-fitr-information-section{
-    height: 165vh;
     display: flex;
     justify-content: center;
     align-items: center;
     position: relative;
+    padding: 35px 0px;
 }
 .eid-ul-fitr-information-section .eid-ul-fitr-information-parent{
     background-color: var(--white-smoke-color);
     width: 50%;
-    margin: auto;
-    height: 155vh;
     border: 1px solid var(--primary-color);
     border-radius: 30px;
     overflow: hidden;
     z-index: 200;
-    /* box-shadow: 0px 0px 200px 200px var(--shadow-light-color); */
 }
 .eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-heading{
     background-color: var(--primary-color);
-    height: 38vh;
     padding: 40px 40px;
     position: relative;
 }
@@ -1059,7 +1022,7 @@ header nav li:hover{
     display: flex;
     justify-content: center;
     align-items: center;
-    border: 3px solid var(--white-smoke-color);
+    border: 3px solid var(--primary-color);
     position: absolute;
     top: 10%;
     right: 4%;
@@ -1074,7 +1037,6 @@ header nav li:hover{
     color: var(--white-smoke-color);
 }
 .eid-ul-fitr-information-section .eid-ul-fitr-information-parent .eid-ul-fitr-information-parent-col{
-    height: 107vh;
     width: 88%;
     margin: auto;
     padding: 50px 0px;
@@ -1103,3 +1065,27 @@ header nav li:hover{
     height: 100%;
     width: 100%;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
